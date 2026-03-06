@@ -1,7 +1,5 @@
 <?php
-//  Konverter Bilangan Desimal ke Hexadecimal
 
-// Baca input (bisa via GET atau form)
 $decimal = isset($_GET['n']) ? $_GET['n'] : (isset($_POST['decimal']) ? $_POST['decimal'] : null);
 $result = null;
 $error = null;
@@ -170,15 +168,16 @@ if ($decimal !== null && $decimal !== '') {
     <?php endif; ?>
 
     <div class="info">
-        Dapat juga diakses via URL: <code>?n=255</code>
+       Omar Altamis Faiz
     </div>
 </div>
 
 <?php
-// Juga handle akses via GET ?n=x untuk output langsung
+
 if (isset($_GET['n']) && $result !== null && !$error) {
-    // Sudah di-handle di atas
+   
 }
 ?>
 </body>
+
 </html>
